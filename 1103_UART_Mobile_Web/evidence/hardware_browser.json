@@ -1,0 +1,25 @@
+{
+  "views": [
+    {
+      "width": 1440,
+      "scrollWidth": 1425,
+      "status": "实时连接 · 每秒刷新",
+      "temperature": "20.0",
+      "sync": "设备 TIME 确认：校时成功",
+      "source": "hardware",
+      "overflow": [],
+      "viewport": "desktop"
+    },
+    {
+      "width": 430,
+      "scrollWidth": 430,
+      "status": "实时连接 · 每秒刷新",
+      "temperature": "20.0",
+      "sync": "设备 TIME 确认：校时成功",
+      "source": "hardware",
+      "overflow": [],
+      "viewport": "mobile"
+    }
+  ],
+  "js_exceptions": []
+}
